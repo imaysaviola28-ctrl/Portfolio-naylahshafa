@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 25px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-main, .btn-cv {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background: #38bdf8;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-cv {
+      margin-left: 10px;
+      background: #22c55e;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      border-left: 5px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e2e8f0;
+      padding: 6px 10px;
+      margin: 5px;
+      border-radius: 6px;
+      font-size: 0.85em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Naylah Shafa Saviola</h1>
+  <p>Social Media Marketing • Digital Marketing • Content Creator</p>
+
+  <!-- Buttons -->
+  <a href="#contact" class="btn-main">Contact Me</a>
+  <a href="cv.pdf" class="btn-cv" download>Download CV</a>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a graduate of Digital Business with a strong interest in Social Media Marketing,
+    Digital Marketing, and Content Creation. I have hands-on experience in managing
+    social media content, analyzing performance, and creating engaging digital campaigns.
+    I am adaptable, communicative, and able to work effectively in a team environment.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Social Media Marketing</span>
+    <span>Content Planning</span>
+    <span>Content Creation</span>
+    <span>Social Media Ads</span>
+    <span>Canva</span>
+    <span>CapCut</span>
+    <span>Adobe Photoshop (Basic)</span>
+    <span>Communication</span>
+    <span>Teamwork</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Social Media Content Management</h3>
+      <p>Planned and managed monthly content calendars, including content creation and performance evaluation.</p>
+    </div>
+    <div class="card">
+      <h3>Digital Campaign Support</h3>
+      <p>Contributed ideas and execution for marketing campaigns, improving engagement and audience reach.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Marketing & Communication Intern</h3>
+    <p><strong>Life Hospitality Hotel Group</strong> • 2025</p>
+    <p>Analyzed social media performance, created and managed content, and contributed to digital campaign ideas.</p>
+  </div>
+  <div class="card" style="margin-top:15px;">
+    <h3>Food Stand Staff</h3>
+    <p><strong>Mr. Cireng</strong> • 2025</p>
+    <p>Handled customer service, managed sales reports, and ensured customer satisfaction.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: naylahshafa3107@gmail.com</p>
+  <p>Phone: +62 882-2856-9287</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/naylah-shafa-71a14b404" target="_blank">naylah-shafa</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Naylah Shafa Saviola • Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
